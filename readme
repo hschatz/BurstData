@@ -1,3 +1,7 @@
+tcontr_AXRB21c: from paper Schatz et. al. 2001 Physical Review Letters, vol. 86, Issue 16, pp. 3471-3474
+
+tcontr_ONEZONE: from paper Cyburt et al. 2016 The Astrophysical Journal, Volume 830, Issue 2, article id. 55, 20 pp.
+
 tcontr file format: 
 
-time(s) temperature(GK) density(g/cm^3) .... 
+time(s) temperature(GK) density(g/cm^3) energy_generation(erg/g/s) neutrino_loss(erg/g/s) cooling(erg/g/s)
